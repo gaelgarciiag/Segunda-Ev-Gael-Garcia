@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Conversión Celsius a Fahrenheit</title>
+</head>
+
+<body>
+
+    <h2>Conversión de °C a °F</h2>
+
+    <input type="number" id="celsius" placeholder="Introduce grados Celsius">
+    <button onclick="convertir()">Convertir</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function convertir() {
+            let c = parseFloat(document.getElementById("celsius").value);
+
+            let fahrenheit = (c * 9 / 5) + 32;
+
+            document.getElementById("resultado").innerText =
+                c + " °C son " + fahrenheit + " °F";
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Condicional 14 </title>
+</head>
+
+<body>
+    <script>
+        let mes = parseInt(prompt("Introduce el número del mes (1-12):"));
+
+        if (isNaN(mes) || mes < 1 || mes > 12) {
+            document.write('<h2 class="error">Error: Introduce un número entre 1 y 12</h2>');
+        } else {
+            let dias;
+
+            if (mes === 2) {
+                dias = "28 o 29 días (depende si es bisiesto)";
+            } else if (mes === 4 || mes === 6 || mes === 9 || mes === 11) {
+                dias = "30 días";
+            } else {
+                dias = "31 días";
+            }
+
+            document.write(`<h2 class="ok">El mes ${mes} tiene: ${dias}</h2>`);
+        }
+    </script>
+</body>
+
+</html>

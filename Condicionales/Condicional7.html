@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Condicional 7</title>
+</head>
+
+<body>
+    <script>
+        let ciclo = prompt("¿En qué ciclo estás? (FP / ESO / Bachillerato / ...)");
+        let edad = parseInt(prompt("¿Cuántos años tienes?"));
+
+        ciclo = ciclo ? ciclo.trim().toUpperCase() : "";
+
+        if (ciclo === "FP" && edad > 18) {
+            document.write("<h2>Bienvenid@ al portal web</h2>");
+            document.write("<p>Puedes acceder a todas las funcionalidades.</p>");
+        } else if (ciclo === "FP" && edad <= 18) {
+            document.write("<h2>Acceso denegado</h2>");
+            document.write("<p>Los alumnos de FP menores o iguales a 18 años no tienen acceso al portal.</p>");
+        } else {
+            document.write("<h2>No aplicable</h2>");
+            document.write("<p>Esta restricción solo aplica a alumnos de FP.</p>");
+        }
+    </script>
+</body>
+
+</html>

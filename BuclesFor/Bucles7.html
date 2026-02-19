@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bucles 7</title>
+</head>
+
+<body>
+
+    <h2>Tabla de Multiplicar</h2>
+
+    Número base:
+    <input type="number" id="num1" min="1" max="10"><br><br>
+
+    Hasta:
+    <input type="number" id="num2" min="1" max="10"><br><br>
+
+    <button onclick="mostrarTabla()">Mostrar Tabla</button>
+
+    <div id="resultado"></div>
+
+    <script>
+
+        const mostrarTabla = () => {
+
+            let numero1 = Number(document.getElementById("num1").value);
+            let numero2 = Number(document.getElementById("num2").value);
+
+            let salida = "<table border='1' cellpadding='5'>";
+
+            for (let i = 1; i <= numero2; i++) {
+                salida += `<tr>
+                        <td>${numero1} x ${i}</td>
+                        <td>=</td>
+                        <td>${numero1 * i}</td>
+                    </tr>`;
+            }
+
+            salida += "</table>";
+
+            document.getElementById("resultado").innerHTML = salida;
+        }
+
+    </script>
+
+</body>
+
+</html>

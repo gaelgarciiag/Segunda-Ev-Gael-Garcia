@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Condicional 10</title>
+</head>
+<body>
+    <script>
+        const edad = parseInt(promp("Introduce tu edad:"));
+
+        if (isNaN(edad) || edad < 1 || edad > 120) {
+            alert("Edad no válida. Debe ser entre 1 y 120 años.");
+        } else {
+            if(edad >18) {
+                alert("Sí tiene permiso de acceso.");
+            } else {
+                alert("No tiene permiso de accceso.");
+            }
+        }
+    </script>
+</body>
+</html>

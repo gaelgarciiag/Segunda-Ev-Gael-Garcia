@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Formulario 08</title>
+</head>
+
+<body>
+
+    <h2>Conversión de Temperaturas</h2>
+
+    <h3>Celsius a Fahrenheit</h3>
+    <input type="number" id="celsius">
+    <button type="button" onclick="cToF()">Convertir</button>
+
+    <h3>Fahrenheit a Celsius</h3>
+    <input type="number" id="fahrenheit">
+    <button type="button" onclick="fToC()">Convertir</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function cToF() {
+            let c = Number(document.getElementById("celsius").value);
+            let f = (c * 9 / 5) + 32;
+            document.getElementById("resultado").innerHTML =
+                c + "°C son " + f + "°F";
+        }
+
+        function fToC() {
+            let f = Number(document.getElementById("fahrenheit").value);
+            let c = (f - 32) * 5 / 9;
+            document.getElementById("resultado").innerHTML =
+                f + "°F son " + c + "°C";
+        }
+    </script>
+
+</body>
+
+</html>

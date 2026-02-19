@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Conidicional 9 </title>
+</head>
+
+<body>
+    <script>
+        const ciclo = prompt("¿En qué ciclo estás?")?.trim().toUpperCase() || "";
+        const edad = parseInt(prompt("¿Cuántos años tienes?")) || 0;
+
+        const esFP = ciclo === "FP";
+        const mayorDe18 = edad > 18;
+        const tieneAcceso = esFP && mayorDe18;
+
+        if (tieneAcceso) {
+            document.body.innerHTML += `<h1 class="success">¡Bienvenid@!</h1>
+            <p class="success">Tienes acceso completo al portal web.</p>`;
+        } else if (esFP && !mayorDe18) {
+            document.body.innerHTML += `<h1 class="denied">Acceso denegado</h1>
+            <p class="denied">Los alumnos de FP ≤ 18 años no pueden acceder al portal.</p>`;
+        } else {
+            document.body.innerHTML += `<h2 class="info">Consulta no aplicable</h2>
+            <p class="info">Esta regla solo afecta a alumnos de FP.</p>`;
+        }
+    </script>
+</body>
+
+</html>

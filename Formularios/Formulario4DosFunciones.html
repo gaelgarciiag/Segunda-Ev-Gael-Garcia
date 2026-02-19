@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Formulario 4 Dos Funciones</title>
+</head>
+
+<body>
+
+    <input type="number" id="numero" placeholder="Introduce un número">
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="cuadrado"></p>
+    <p id="cubo"></p>
+
+    <script>
+        function calcularCuadrado(numero) {
+            return numero * numero;
+        }
+
+        function calcularCubo(numero) {
+            return numero * numero * numero;
+        }
+
+        function calcular() {
+            let numero = parseFloat(document.getElementById("numero").value);
+
+            document.getElementById("cuadrado").innerText =
+                "Cuadrado: " + calcularCuadrado(numero);
+
+            document.getElementById("cubo").innerText =
+                "Cubo: " + calcularCubo(numero);
+        }
+    </script>
+
+</body>
+
+</html>

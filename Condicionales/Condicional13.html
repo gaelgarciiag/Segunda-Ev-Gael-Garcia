@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Condicional 14</title>
+</head>
+<script>
+    let edad, final;
+    edad = prompt("edad?", "0");
+
+    if (isNaN(edad)) {
+        final = "Error. No es un numero";
+    } else {
+        final = (edad < 18) ? "Demasiado joven" : "Mayor de edad";
+    }
+    document.write(final);
+
+</script>
+
+</html>

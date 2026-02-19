@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Funciones 2</title>
+</head>
+
+<body>
+
+    <h2>Ejercicio de Depuración</h2>
+
+    <input type="text" id="nombre" placeholder="Introduce tu nombre">
+    <button onclick="saludar()">Llamada a función</button>
+
+    <p id="resultado"></p>
+
+    <script>
+
+        function saludar() {
+            let nombre = document.getElementById("nombre").value;
+            document.write(`Hola ${nombre}`);
+        }
+
+    </script>
+
+</body>
+
+</html>
